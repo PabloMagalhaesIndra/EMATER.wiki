@@ -1,0 +1,7 @@
+[UC01 ao UC03 Login](https://docs.google.com/document/d/1PkM8lPxkMzThFil0AUXtTQFR8wqm46qv/edit?rtpof=true&sd=true)
+[UC004 Manter Cliente](https://docs.google.com/document/d/1hb65BepgZWnaHh3GCcMjMVohbcBd8Bd4/edit#heading=h.a4m3r5dx3qiw)
+[UC005 Manter Propriedade](https://docs.google.com/document/d/1tgUfAeV1Js41M-T0WAOyczRwEyWvlg1s/edit)
+[UC006 e UC007 Manter Atendimento e Relatório](https://docs.google.com/document/d/1leyM5_IZyVcQzRtdqJ1_m1ASiDKiiuBz/edit)
+[UC008 Log de Auditoria](https://docs.google.com/document/d/16emg0dSkXdBAEK2wTprffjrJPpth_lQq/edit)
+[Perfil Produtivo WEB](https://docs.google.com/document/d/1oPC4qWrhDH2fpya3URhCOiDgpGWeiS3Z/edit?pli=1)
+[Registros Bug - Perfil Produtivo WEB (pós 2ª entrega)](https://docs.google.com/document/d/1D-6WLsB5Y2r3JfXRHKVtQ90UQVek_ou2/edit?pli=1)
