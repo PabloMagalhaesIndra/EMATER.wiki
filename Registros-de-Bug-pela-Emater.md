@@ -5,3 +5,4 @@
 * [UC008 Log de Auditoria](https://docs.google.com/document/d/16emg0dSkXdBAEK2wTprffjrJPpth_lQq/edit)
 * [Perfil Produtivo WEB](https://docs.google.com/document/d/1oPC4qWrhDH2fpya3URhCOiDgpGWeiS3Z/edit?pli=1)
 * [Registros Bug - Perfil Produtivo WEB (pós 2ª entrega)](https://docs.google.com/document/d/1D-6WLsB5Y2r3JfXRHKVtQ90UQVek_ou2/edit?pli=1)
+* [Registros Bug - Perfil Produtivo MOBILE](https://docs.google.com/document/d/1amyY6firu24enQdit4ajEUSh_T5KXvgv/edit)
